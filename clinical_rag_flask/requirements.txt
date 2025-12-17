@@ -1,0 +1,11 @@
+flask
+faiss-cpu
+sentence-transformers
+pypdf2
+python-docx
+transformers
+torch
+google-genai
+chromadb
+python-dotenv
+redis
